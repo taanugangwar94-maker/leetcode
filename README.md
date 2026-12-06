@@ -185,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/taanugangwar94-maker/leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/taanugangwar94-maker/leetcode/tree/main/C++/Easy/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/taanugangwar94-maker/leetcode/tree/main/C++/Easy/3120-count-the-number-of-special-characters-i/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/taanugangwar94-maker/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -202,6 +203,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0647-palindromic-substrings](https://github.com/taanugangwar94-maker/leetcode/tree/main/C++/Medium/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/taanugangwar94-maker/leetcode/tree/main/C++/Easy/0680-valid-palindrome-ii/) | Easy |
 | [0917-reverse-only-letters](https://github.com/taanugangwar94-maker/leetcode/tree/main/C++/Easy/0917-reverse-only-letters/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/taanugangwar94-maker/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
